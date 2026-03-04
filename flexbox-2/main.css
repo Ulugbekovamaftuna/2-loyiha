@@ -1,0 +1,56 @@
+.container {
+    border: 1px solid red;
+    margin: 12000px auto;
+    width: 12000px;
+    padding: 20px;
+}
+.card-container {
+
+     border: 1px solid yellow;
+     padding: 5px;
+     background-color: yellow;
+  
+}
+
+.card {
+    border: 1px solid red;
+    
+}
+
+.card-1 {
+    width: 49%;
+}
+.card-2 {
+    width: 99%;
+}
+.card-3 {
+    width: 24%;
+}
+.card-4 {
+    width: 19%;
+}
+.card-5 {
+    width: 15,7%;
+}
+.card-6 {
+    width: 13,3%;
+}
+.card-7 {
+    width: 11,5%;
+}
+.card-8 {
+    width: 10,1;
+}
+
+.card-9 {
+    width: 9%;
+}
+.card-10 {
+    width: 8,1%;
+}
+.card-11 {
+    width: 7,3%;
+}
+.card-12 {
+    width: 6,3%;
+}
